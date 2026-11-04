@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>What MissP Found | Larry's Barber College (Proposal Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/site.css"><link rel="icon" href="assets/img/lbc-logo.webp"></head>
+<body>
+<div class="preview-bar"><strong>Proposal preview</strong> by McGhee Consulting Group for Larry's Barber College. Not the official site.</div>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/lbc-logo.webp" alt="Larry's Barber College logo"><span><b>Larry's Barber College</b><small>Educating a new generation of barbers</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+<nav class="main" id="mainnav" aria-label="Main"><a href="index.html">Home</a><a href="story.html">His Story</a><a href="paul-hall.html">Paul Hall</a><a href="locations.html">Locations</a><a href="programs.html">Programs</a><a href="enroll.html">Enroll</a><a href="shop.html">Shop</a><a href="consumer-information.html">Consumer Info</a><a href="contact.html">Contact</a><a href="missp-found.html" class=room aria-current=page>What MissP Found</a><a href="your-2000-a-month.html" class=room>Your $2,000 a Month</a></nav>
+</div></header>
+<main><section class="band" data-room-gate><div class="wrap"><div class="gate">
+<p class="eyebrow">Proposal room</p><h1 style="font-size:52px">For Dr. Roberts</h1>
+<p>This room holds MissP's review and Earl's offer. Enter the passphrase from Earl's message to come in.</p>
+<form id="gateform"><label for="pp" class="fine">Passphrase</label><input id="pp" type="password" autocomplete="off" required><button class="btn" type="submit">Enter the room</button><p class="err" id="gerr" aria-live="polite"></p></form>
+</div></div></section>
+<div data-room-content>
+<section class="page-head"><div class="wrap"><p class="eyebrow">Proposal room &middot; From MissP</p><h1>What MissP found</h1>
+<p class="lead">Doc, I'm MissP. I sing lead on research in Earl's band. Earl asked me to go through larrysbarbercollege.com page by page, the way a new student or a parent would. Here's what I found, and what this preview does about it.</p></div></section>
+<section class="band"><div class="wrap"><h3>1. Your story was six clicks deep.</h3><div class="ba"><div class="before"><b>Before</b>The basement at 13, Matteson at 18, the jail program with more than 300 graduates and the stages you've played were tucked away on a staff page.</div><div class="after"><b>Now</b>Your story is on the front porch, with its own page.</div></div><h3>2. The site still says 2017.</h3><div class="ba"><div class="before"><b>Before</b>The homepage says the South Suburbs college is opening "in the Summer of 2017."</div><div class="after"><b>Now</b>That line is retired, and Paul Hall at 101st and Halsted has its own page.</div></div><h3>3. New students left through a Google Form.</h3><div class="ba"><div class="before"><b>Before</b>Registration sent people off your site.</div><div class="after"><b>Now</b>A clean Enroll page keeps them with you. In the full package, your Bandstand desk answers, follows up on and logs every inquiry.</div></div><h3>4. Most pictures had no description.</h3><div class="ba"><div class="before"><b>Before</b>9 of the 10 images on your homepage had no alt text, which hurts screen-reader users and search engines.</div><div class="after"><b>Now</b>Every image is described.</div></div><h3>5. Your numbers were scattered.</h3><div class="ba"><div class="before"><b>Before</b>Tuition, outcome rates, the FAFSA code and campus details were spread across several pages.</div><div class="after"><b>Now</b>They're in one clear view on Programs and Locations.</div></div><h3>6. The shop was thin.</h3><div class="ba"><div class="before"><b>Before</b>The shop showed two items.</div><div class="after"><b>Now</b>Both books and Bump Therapy are together, with room for your brushes and DVD.</div></div>
+<p class="lead" style="margin-top:30px"><b>Your story is first-class, Doc. Your website was still wearing a 2021 fade. This is what a fresh cut looks like.</b> Nothing on this preview goes live on your real site without your yes.</p><p>MissP, McGhee Consulting Group</p>
+<div class="btns"><a class="btn" href="your-2000-a-month.html">See Earl's offer</a></div></div></section></div></main>
+<footer class="site"><div class="wrap"><span>&copy; 2026 Larry's Barber College &middot; info@larrysbarbercollege.com</span><span>Proposal preview prepared by McGhee Consulting Group</span></div></footer>
+<div class="sidekick" id="sidekick"><div class="tip" role="status"><b>MissP</b>This is my page, Doc. Every change I made, with the before and the after.</div><button aria-label="Show MissP's tip for this page" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="17" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg></button></div>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',e=>{const n=document.getElementById('mainnav');const o=n.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)});
+const sk=document.getElementById('sidekick');sk.querySelector('button').addEventListener('click',e=>{const o=sk.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)});
+</script>
+<script>
+const H="02a4a11a3a1fb5aec834fc38e3b0cce2d2cb3d6d42afb7334b2650089b4cd45a";
+async function sha(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+if(sessionStorage.getItem('lbcRoom')===H)document.body.classList.add('room-open');
+document.getElementById('gateform').addEventListener('submit',async e=>{e.preventDefault();const v=document.getElementById('pp').value.trim().toLowerCase();
+if(await sha(v)===H){sessionStorage.setItem('lbcRoom',H);document.body.classList.add('room-open');window.scrollTo(0,0)}else{document.getElementById('gerr').textContent='That passphrase didn\'t match. Check Earl\'s message and try again.'}});
+</script>
+</body></html>

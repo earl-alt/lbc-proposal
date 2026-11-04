@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Your $2,000 a Month | Larry's Barber College (Proposal Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/site.css"><link rel="icon" href="assets/img/lbc-logo.webp"></head>
+<body>
+<div class="preview-bar"><strong>Proposal preview</strong> by McGhee Consulting Group for Larry's Barber College. Not the official site.</div>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/lbc-logo.webp" alt="Larry's Barber College logo"><span><b>Larry's Barber College</b><small>Educating a new generation of barbers</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+<nav class="main" id="mainnav" aria-label="Main"><a href="index.html">Home</a><a href="story.html">His Story</a><a href="paul-hall.html">Paul Hall</a><a href="locations.html">Locations</a><a href="programs.html">Programs</a><a href="enroll.html">Enroll</a><a href="shop.html">Shop</a><a href="consumer-information.html">Consumer Info</a><a href="contact.html">Contact</a><a href="missp-found.html" class=room>What MissP Found</a><a href="your-2000-a-month.html" class=room aria-current=page>Your $2,000 a Month</a></nav>
+</div></header>
+<main><section class="band" data-room-gate><div class="wrap"><div class="gate">
+<p class="eyebrow">Proposal room</p><h1 style="font-size:52px">For Dr. Roberts</h1>
+<p>This room holds MissP's review and Earl's offer. Enter the passphrase from Earl's message to come in.</p>
+<form id="gateform"><label for="pp" class="fine">Passphrase</label><input id="pp" type="password" autocomplete="off" required><button class="btn" type="submit">Enter the room</button><p class="err" id="gerr" aria-live="polite"></p></form>
+</div></div></section>
+<div data-room-content>
+<section class="page-head"><div class="wrap"><p class="eyebrow">Proposal room &middot; From Earl</p><h1>Your $2,000 a month</h1></div></section>
+<section class="band"><div class="wrap grid"><div class="s8 letter">
+<p>Dr. Roberts,</p>
+<p>This is your price, and nobody else has been offered this package. In all of MCG's work, I've never put this much on the table for one client. I'm doing it because of what you've built: a school that gives young people a better alternative than the streets, and a barber college inside Cook County Jail that most people said couldn't work.</p>
+</div>
+<div class="s6 card"><h3>Included every month</h3><ul>
+<li><b>Your website:</b> this rebuild, kept current every month</li>
+<li><b>A seat on our Bandstand AI desk:</b> it answers enrollment inquiries, follows up and logs every prospective student</li>
+<li><b>A compliance calendar:</b> the reports and deadlines your schools are responsible for, all in one place</li>
+<li><b>Market research and a funding scan:</b> grants, programs and partners that fit your mission</li>
+<li><b>Paul Hall soft-opening support:</b> planning, outreach and follow-through</li>
+<li><b>Your sign-off on everything:</b> nothing sends, publishes or spends without your yes</li></ul></div>
+<div class="s6 card"><h3>Start before the Paul Hall soft opening, and you also get</h3><ol class="bonus">
+<li><b>A Safelight portrait session</b> for you, plus headshots for your instructors.</li>
+<li><b>The soft opening covered two ways:</b> a lead event photographer for the whole day, and my medium-format Hasselblad frames.</li>
+<li><b>A state board study guide</b> in plain language, with practice questions on sanitation, pathogens, and patch and strand tests.</li>
+<li><b>Your rate locked</b> at $2,000 a month for your first 12 months.</li></ol></div>
+<div class="s8 letter"><p>There's no pressure here. Let's talk, and you decide.</p><p>Respectfully,<br>Earl J. McGhee Jr.<br>McGhee Consulting Group</p>
+<div class="btns"><a class="btn" href="https://scheduler.zoom.us/earl-mcghee/grab-a-call-with-earl">Grab a call with Earl</a><a class="btn ghost" href="tel:+18723143526">Call Earl: (872) 314-3526</a></div></div>
+</div></section></div></main>
+<footer class="site"><div class="wrap"><span>&copy; 2026 Larry's Barber College &middot; info@larrysbarbercollege.com</span><span>Proposal preview prepared by McGhee Consulting Group</span></div></footer>
+<div class="sidekick" id="sidekick"><div class="tip" role="status"><b>MissP</b>Earl wrote this page himself, Doc. It's your price, and no one else has been offered it.</div><button aria-label="Show MissP's tip for this page" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="17" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg></button></div>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',e=>{const n=document.getElementById('mainnav');const o=n.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)});
+const sk=document.getElementById('sidekick');sk.querySelector('button').addEventListener('click',e=>{const o=sk.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)});
+</script>
+<script>
+const H="02a4a11a3a1fb5aec834fc38e3b0cce2d2cb3d6d42afb7334b2650089b4cd45a";
+async function sha(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+if(sessionStorage.getItem('lbcRoom')===H)document.body.classList.add('room-open');
+document.getElementById('gateform').addEventListener('submit',async e=>{e.preventDefault();const v=document.getElementById('pp').value.trim().toLowerCase();
+if(await sha(v)===H){sessionStorage.setItem('lbcRoom',H);document.body.classList.add('room-open');window.scrollTo(0,0)}else{document.getElementById('gerr').textContent='That passphrase didn\'t match. Check Earl\'s message and try again.'}});
+</script>
+</body></html>

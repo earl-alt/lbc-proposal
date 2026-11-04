@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Enroll | Larry's Barber College (Proposal Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/site.css"><link rel="icon" href="assets/img/lbc-logo.webp"></head>
+<body>
+<div class="preview-bar"><strong>Proposal preview</strong> by McGhee Consulting Group for Larry's Barber College. Not the official site.</div>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/lbc-logo.webp" alt="Larry's Barber College logo"><span><b>Larry's Barber College</b><small>Educating a new generation of barbers</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+<nav class="main" id="mainnav" aria-label="Main"><a href="index.html">Home</a><a href="story.html">His Story</a><a href="paul-hall.html">Paul Hall</a><a href="locations.html">Locations</a><a href="programs.html">Programs</a><a href="enroll.html" aria-current=page>Enroll</a><a href="shop.html">Shop</a><a href="consumer-information.html">Consumer Info</a><a href="contact.html">Contact</a><a href="missp-found.html" class=room>What MissP Found</a><a href="your-2000-a-month.html" class=room>Your $2,000 a Month</a></nav>
+</div></header>
+<main>
+<section class="page-head"><div class="wrap"><p class="eyebrow">No Google Form</p><h1>Start your enrollment</h1><p class="lead">Tell us a little about you, and admissions will call you.</p></div></section>
+<section class="band"><div class="wrap grid"><div class="s8 card">
+<form class="enroll" id="enrollform">
+<label>Full name<input name="name" required autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+<label class="full">Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Program<select name="program"><option>Barber program (1,500 hours)</option><option>Barber instructor (1,000 hours)</option><option>Barber instructor (500 hours)</option><option>Not sure yet</option></select></label>
+<label>Campus<select name="campus"><option>Paul Hall (101st &amp; Halsted)</option><option>104th St. / South Halsted</option><option>79th Street</option><option>Joliet</option><option>Rockford</option></select></label>
+<label class="full">Best time to call<select name="time"><option>Morning</option><option>Afternoon</option><option>Late afternoon</option></select></label>
+<div class="full"><button class="btn" type="submit">Send my information</button><p class="fine" style="margin-top:10px">Preview only. This form doesn't send anything.</p></div>
+</form>
+<div class="thanks" id="thanks" role="status"><h3>Thank you</h3><p>In the full version, your inquiry is logged by the Bandstand desk, and admissions calls you back.</p><p class="fine">Preview only. Nothing was sent.</p></div>
+</div></div></section>
+<script>document.getElementById('enrollform').addEventListener('submit',e=>{e.preventDefault();e.target.style.display='none';document.getElementById('thanks').classList.add('show')})</script></main>
+<footer class="site"><div class="wrap"><span>&copy; 2026 Larry's Barber College &middot; info@larrysbarbercollege.com</span><span>Proposal preview prepared by McGhee Consulting Group</span></div></footer>
+<div class="sidekick" id="sidekick"><div class="tip" role="status"><b>MissP</b>New students used to leave your site for a Google Form. This one keeps them with you and works on an iPhone.</div><button aria-label="Show MissP's tip for this page" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="17" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg></button></div>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',e=>{const n=document.getElementById('mainnav');const o=n.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)});
+const sk=document.getElementById('sidekick');sk.querySelector('button').addEventListener('click',e=>{const o=sk.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)});
+</script>
+
+</body></html>
